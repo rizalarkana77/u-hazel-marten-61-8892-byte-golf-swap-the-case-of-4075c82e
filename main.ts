@@ -1,1 +1,2 @@
-import f from"fs";let n=f.readdirSync("/input")[0],b=f.readFileSync("/input/"+n),o="/output/"+n.slice(0,-3)+".out";f.writeFileSync(o,b.map(c=>c^32*((c|32)>96&(c|32)<123)));b.at(-1)^10&&f.appendFileSync(o,"\n")
+import f from"fs";
+let n=f.readdirSync("/input")[0],b=f.readFileSync("/input/"+n),o="/output/"+n.slice(0,-3)+".out";f.writeFileSync(o,b.map(c=>c^32*((c|32)>96&(c|32)<123)));b.at(-1)^10&&f.appendFileSync(o,"\n")
